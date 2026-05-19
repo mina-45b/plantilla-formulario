@@ -1,0 +1,224 @@
+main {
+    display: flex;
+    flex-direction: column;
+    row-gap: 2em;
+    width: 80%;
+    height: 100vh;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+}
+
+main .botones {
+    display: flex;
+    column-gap: 8em;
+    justify-content: center;
+    width: 100%;
+}
+
+
+main .boton {
+    width: 23%;
+    padding: .5em;
+    background-color: var(--bc-color-botones);
+    border-radius: .5em;
+    border: none;
+    text-align: center;
+
+    text-transform: capitalize;
+    color: var(--color-letter-secundary);
+}
+
+main .text {
+    display: flex;
+    flex-direction: column;
+    text-transform: uppercase;
+}
+
+main .text .title {
+    font-size: 1.5em;
+}
+
+
+main .text .blod{
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+
+.acceder, .registrarse {
+    display: none;
+} 
+
+
+form {
+    width: 70%;
+    margin: auto;
+    padding: 1em;
+    font-size: 1em;
+    background-color: rgba(255, 255, 255, 0.541);
+
+    border: 40px solid rgba(0, 0, 0, 0.37);
+    border-radius: .5em;
+
+}
+
+form i {
+    color: var(--color-letter-secundary);
+}
+
+form .cerrar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2em;
+    
+}
+
+form .cerrar h2 {
+    color: var(--color-letter-secundary);
+    font-weight: 600;
+}
+
+form .check {
+    display: flex;
+    column-gap: 1em;
+    justify-content: center;
+    color: var(--color-letter-secundary);
+    margin: 1em;
+} 
+
+form .check , .acceder .acceso a {
+    font-size: .5em;
+}
+
+.registrarse .check a {
+    color: var(--color-letter-secundary);
+}
+
+form .input {
+    margin: .5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: .5em;
+}
+
+
+form .input input {
+    padding: 1em;
+    width: 35%;
+    border-radius: .5em;
+    border: none;
+}
+
+.acceder .acceso, .registrarse .registro {
+    display: flex;
+    justify-content: space-between;
+    padding: .5em 0;
+}
+
+.acceder .acceso a {
+    color: var(--color-letter-secundary);
+}
+
+
+form button {
+    padding: .5em;
+    width: 20%;
+    font-weight: 600;
+    border: 1px solid var(--color-letter-secundary);
+    border-radius: .5em;
+}
+
+@keyframes myAnimation {
+    from {
+      transform: scale(0.5); 
+      opacity: 0;
+      visibility: hidden;
+      
+    }
+    to {
+      transform: scale(1); 
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  
+.animated-element {
+    animation-name: myAnimation;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-direction: reverse;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+    
+  }
+
+  .animated-element2 {
+    animation-name: myAnimation;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+    
+  }
+
+
+
+
+@media screen and (max-width: 768px) {
+
+    main {
+        width: 100%;
+        height: 100vh;
+    }
+
+
+    main .botones {
+        flex-direction: column;
+        row-gap: 3em;
+        align-items: center;
+    }
+    
+    main .boton {
+        width: 40%;
+        padding: .5em;
+        background-color: var(--bc-color-botones);
+        border-radius: .5em;
+        border: none;
+        text-align: center;
+    
+        text-transform: capitalize;
+
+    }
+
+    main form {
+        width: 80%;
+
+        padding: .5em;
+        font-size: 1em;
+        background-color: rgba(255, 255, 255, 0.541);
+
+        border: 20px solid rgba(0, 0, 0, 0.37);
+        border-radius: .5em;
+    }
+
+    form button {
+        font-size: .6em;
+    }
+
+    form .input input {
+        padding: 1em;
+        width: 70%;
+        border-radius: .5em;
+        border: none;
+    }
+
+     
+}

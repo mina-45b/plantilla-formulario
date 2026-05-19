@@ -1,0 +1,51 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Megrim&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-letter-primary: rgb(255, 255, 255);
+    --color-letter-secundary: rgb(0,0,0);
+    --bc-footer:rgb(0,0,0);
+    --bc-color-botones: rgb(255, 255, 255);
+}
+
+.container {
+    background: url(/media/astronomy-3199541.jpg) no-repeat top left / cover;
+    color: var(--color-letter-primary);
+    font-size: 1.5em;
+}
+
+.container, .container2 {
+    font-family: "Google Sans Flex", sans-serif;
+    
+}
+
+.container2 {
+    background-color: var(--bc-footer);
+    color: var(--color-letter-primary);
+    font-size: 1em;
+}
+
+.title {
+    font-family: "Megrim", system-ui;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        font-size: 1em;
+    }
+
+    .container2 {
+        font-size: .8em;
+    }
+    
+}
+

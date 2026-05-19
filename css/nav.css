@@ -1,0 +1,22 @@
+nav {
+    display: flex;
+    column-gap: 1em;
+    text-transform: capitalize;
+    justify-content: center;
+}
+
+nav a {
+    color: var(--color-letter-primary);
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+@media screen and (max-width: 768px) {
+    nav {
+        text-align: center;
+    }
+}

@@ -1,0 +1,29 @@
+footer .social {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+}
+
+footer .social .icons {
+    display: flex;
+    column-gap: 1em;
+    
+}
+
+footer .social .icons a, footer .copy-right a {
+    text-decoration: none;
+    color: var(--color-letter-primary);
+}
+
+footer .copy-right {
+    display: flex;
+    justify-content: center;
+    column-gap: 1em;
+    padding: 1em;
+    text-align: center;
+}
+
+footer .copy-right a:hover {
+    text-decoration: underline;
+}
